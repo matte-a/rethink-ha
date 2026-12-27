@@ -3,14 +3,14 @@ name: Rethink
 version: '0.1.6'
 slug: rethink
 description: Cloud-free support for LG ThinQ appliances.
-url: https://github.com/anszom/rethink
+url: https://github.com/matte-a/rethink
 arch:
     - aarch64
     - amd64
     - armv7
 
 # Container image & init
-image: ghcr.io/anszom/rethink
+image: ghcr.io/matte-a/rethink
 init: true
 
 # Selects add-on mode in rethink-cloud - it configures itself from the Supervisor
