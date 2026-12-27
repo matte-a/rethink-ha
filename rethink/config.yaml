@@ -1,6 +1,6 @@
 # Add-on identity
 name: Rethink
-version: '0.1.6'
+version: '0.1.7'
 slug: rethink
 description: Cloud-free support for LG ThinQ appliances.
 url: https://github.com/matte-a/rethink
